@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.HospedagemContratada"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#0B1F3A">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20"
+                             Spacing="15"
+                             VerticalOptions="Center">
+
+            <Label Text="Reserva Confirmada"
+                   TextColor="#FFD700"
+                   FontSize="34"
+                   FontAttributes="Bold"
+                   HorizontalTextAlignment="Center" />
+
+            <Label x:Name="lbl_descricao"
+                   TextColor="White"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalTextAlignment="Center" />
+
+            <Frame BackgroundColor="#FFFFFF"
+                   CornerRadius="20"
+                   Padding="15"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="Dados da Hospedagem"
+                           TextColor="#0B1F3A"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           HorizontalTextAlignment="Center" />
+
+                    <Frame BackgroundColor="#F2F6FA"
+                           CornerRadius="15"
+                           Padding="12">
+                        <HorizontalStackLayout HorizontalOptions="Center"
+                                               Spacing="25">
+
+                            <HorizontalStackLayout>
+                                <Label Text="Adultos: "
+                                       TextColor="#0B1F3A" />
+                                <Label x:Name="lbl_adultos"
+                                       TextColor="#C49A00"
+                                       FontAttributes="Bold" />
+                            </HorizontalStackLayout>
+
+                            <HorizontalStackLayout>
+                                <Label Text="Crianças: "
+                                       TextColor="#0B1F3A" />
+                                <Label x:Name="lbl_criancas"
+                                       TextColor="#C49A00"
+                                       FontAttributes="Bold" />
+                            </HorizontalStackLayout>
+
+                        </HorizontalStackLayout>
+                    </Frame>
+
+                    <Frame BackgroundColor="#F2F6FA"
+                           CornerRadius="15"
+                           Padding="12">
+                        <Grid ColumnDefinitions="*, *, *"
+                              RowDefinitions="Auto, Auto"
+                              ColumnSpacing="8">
+
+                            <Label Grid.Row="0" Grid.Column="0"
+                                   Text="Check-in"
+                                   TextColor="#0B1F3A"
+                                   FontAttributes="Bold"
+                                   HorizontalTextAlignment="Center" />
+
+                            <Label Grid.Row="0" Grid.Column="1"
+                                   Text="Check-out"
+                                   TextColor="#0B1F3A"
+                                   FontAttributes="Bold"
+                                   HorizontalTextAlignment="Center" />
+
+                            <Label Grid.Row="0" Grid.Column="2"
+                                   Text="Estadia"
+                                   TextColor="#0B1F3A"
+                                   FontAttributes="Bold"
+                                   HorizontalTextAlignment="Center" />
+
+                            <Label Grid.Row="1" Grid.Column="0"
+                                   x:Name="lbl_checkin"
+                                   TextColor="#C49A00"
+                                   HorizontalTextAlignment="Center" />
+
+                            <Label Grid.Row="1" Grid.Column="1"
+                                   x:Name="lbl_checkout"
+                                   TextColor="#C49A00"
+                                   HorizontalTextAlignment="Center" />
+
+                            <Label Grid.Row="1" Grid.Column="2"
+                                   x:Name="lbl_estadia"
+                                   TextColor="#C49A00"
+                                   HorizontalTextAlignment="Center" />
+                        </Grid>
+                    </Frame>
+
+                    <Frame BackgroundColor="#FFD700"
+                           CornerRadius="15"
+                           Padding="15">
+                        <HorizontalStackLayout HorizontalOptions="Center">
+                            <Label Text="Valor Total: "
+                                   TextColor="#0B1F3A"
+                                   FontSize="20"
+                                   FontAttributes="Bold" />
+
+                            <Label x:Name="lbl_total"
+                                   TextColor="#0B1F3A"
+                                   FontSize="20"
+                                   FontAttributes="Bold" />
+                        </HorizontalStackLayout>
+                    </Frame>
+
+                    <Button Text="Voltar"
+                            HorizontalOptions="Center"
+                            Clicked="Button_Clicked"
+                            BackgroundColor="#0B1F3A"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="25"
+                            WidthRequest="150"
+                            HeightRequest="50" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
